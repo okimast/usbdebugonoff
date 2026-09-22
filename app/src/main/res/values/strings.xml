@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USBデバッグ切替</string>
+    <string name="tile_label">USBデバッグ</string>
+    <string name="widget_description">USBデバッグをワンタップで切り替えます。</string>
+
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <string name="toggle_failed">切り替えに失敗しました。権限が無いか、この端末では設定の書き換えが制限されています。</string>
+
+    <string name="permission_needed_title">権限の付与が必要です</string>
+    <string name="permission_needed_body">USBデバッグの切り替えには、システム設定を書き換えるための特別な権限が必要です。この権限はアプリからは要求できないため、PCまたはrootから一度だけ手動で付与してください。一度付与すれば、アンインストールするまで有効です。</string>
+
+    <string name="root_grant_title">rootで付与する</string>
+    <string name="root_grant_body">この端末ではrootが使えます。ボタンを押すと、権限の付与をその場で実行します。PCは不要です。</string>
+    <string name="root_unavailable_body">この端末ではrootが使えないため、下のadbコマンドをPCから実行してください。</string>
+    <string name="root_grant_button">rootで権限を付与</string>
+    <string name="root_grant_success">権限を付与しました。</string>
+    <string name="root_grant_failed">権限を付与できませんでした。rootが許可されているか確認してください。</string>
+
+    <string name="adb_command_title">PCから付与する場合</string>
+    <string name="copy_button">コマンドをコピー</string>
+
+    <string name="usage_title">使い方</string>
+    <string name="usage_body">通知シェードの編集画面から「USBデバッグ」タイルを追加するか、ホーム画面を長押しして本アプリのウィジェットを配置してください。タイルもウィジェットも、タップするだけで切り替わります。常駐する処理は無いため、端末の動作には影響しません。</string>
+
+    <string name="warning_title">注意</string>
+    <string name="warning_body">USBデバッグをOFFにしたまま本アプリをアンインストールすると、PCから接続できず権限を付与し直せなくなります。その場合は設定アプリの開発者向けオプションから手動でONに戻してください。</string>
+</resources>

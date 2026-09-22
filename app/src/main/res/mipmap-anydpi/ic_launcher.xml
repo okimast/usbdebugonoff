@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 8.0 未満向け。アダプティブアイコンが使えないため、背景と前景を重ねて作る。 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_launcher_background" />
+    <item
+        android:drawable="@drawable/ic_launcher_foreground"
+        android:bottom="-18dp"
+        android:left="-18dp"
+        android:right="-18dp"
+        android:top="-18dp" />
+</layer-list>

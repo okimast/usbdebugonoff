@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 配色は Compose 側で組み立てるため、土台は端末既定のテーマのみ。 -->
+    <style name="Theme.UsbDebugToggle" parent="android:Theme.DeviceDefault.NoActionBar" />
+</resources>
