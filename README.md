@@ -17,7 +17,7 @@ PCから付与する場合(端末でUSBデバッグをONにして接続した状
 
 ```
 ./gradlew assembleDebug
-adb install app/build/outputs/apk/debug/app-debug.apk
+adb install --user 0 app/build/outputs/apk/debug/app-debug.apk
 adb shell pm grant com.mt.usbdebugtoggle android.permission.WRITE_SECURE_SETTINGS
 ```
 
